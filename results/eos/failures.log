@@ -1,0 +1,13 @@
+2026-12-14T14:14:28+00:00 docker compose run --rm -T tools generate.sh
+2026-12-14T14:15:09+00:00 checkpoint #6, 5054 ms since completion, отправлено 1000 из 8949
+2026-12-14T14:15:09+00:00 docker kill hw-transfers-taskmanager-1
+2026-12-14T14:15:24+00:00 docker start hw-transfers-taskmanager-1
+2026-12-14T14:15:32+00:00 RUNNING, restored checkpoint #6
+2026-12-14T14:16:25+00:00 checkpoint #12, 5248 ms since completion, отправлено 5000 из 8949
+2026-12-14T14:16:25+00:00 docker kill hw-transfers-taskmanager-1
+2026-12-14T14:16:40+00:00 docker start hw-transfers-taskmanager-1
+2026-12-14T14:16:48+00:00 RUNNING, restored checkpoint #12
+2026-12-14T14:17:41+00:00 ✓ Готово за 188 с; в топике transfers записей: 8949
+2026-12-14T14:17:52+00:00 LAG=0 for all 6 partitions
+2026-12-14T14:17:52+00:00 docker compose run --rm -T tools check.sh eos
+2026-12-14T14:18:50+00:00 check.sh exit code 0

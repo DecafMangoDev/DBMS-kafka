@@ -1,0 +1,7 @@
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Запуск: bootstrap=kafka-1:9092,kafka-2:9092,kafka-3:9092, input=transfers, prefix=alos, guarantee=at_least_once
+Job has been submitted with JobID 4b9caad7da95e12c3b71e39597230a16
