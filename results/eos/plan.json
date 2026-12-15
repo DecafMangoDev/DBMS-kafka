@@ -1,0 +1,49 @@
+{
+  "plan": {
+    "jid": "944c65810b53b5c590c90277bc2b7f13",
+    "name": "transfers-eos",
+    "type": "STREAMING",
+    "nodes": [
+      {
+        "id": "48465b745f6db355f830d88a21971fbf",
+        "parallelism": 2,
+        "operator": "",
+        "operator_strategy": "",
+        "description": "Calculate balances<br/>+- Write balances: Writer<br/>   +- Write balances: Committer<br/>",
+        "inputs": [
+          {
+            "num": 0,
+            "id": "fcd3a7fd929b6694cf6d49acb47932f4",
+            "ship_strategy": "HASH",
+            "exchange": "pipelined_bounded"
+          }
+        ],
+        "optimizer_properties": {}
+      },
+      {
+        "id": "fcd3a7fd929b6694cf6d49acb47932f4",
+        "parallelism": 2,
+        "operator": "",
+        "operator_strategy": "",
+        "description": "Deduplicate transfers<br/>:- Write duplicates: Writer<br/>:  +- Write duplicates: Committer<br/>+- Create ledger entries<br/>   +- Write ledger: Writer<br/>      +- Write ledger: Committer<br/>",
+        "inputs": [
+          {
+            "num": 0,
+            "id": "bc764cd8ddf7a0cff126f51c16239658",
+            "ship_strategy": "HASH",
+            "exchange": "pipelined_bounded"
+          }
+        ],
+        "optimizer_properties": {}
+      },
+      {
+        "id": "bc764cd8ddf7a0cff126f51c16239658",
+        "parallelism": 2,
+        "operator": "",
+        "operator_strategy": "",
+        "description": "Source: Transfers<br/>",
+        "optimizer_properties": {}
+      }
+    ]
+  }
+}

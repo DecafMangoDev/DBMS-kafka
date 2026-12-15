@@ -1,0 +1,7 @@
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+transfers-eos   transfers       0          1474            1474            0               -               -               -
+transfers-eos   transfers       1          1562            1562            0               -               -               -
+transfers-eos   transfers       2          1457            1457            0               -               -               -
+transfers-eos   transfers       3          1410            1410            0               -               -               -
+transfers-eos   transfers       4          1491            1491            0               -               -               -
+transfers-eos   transfers       5          1555            1555            0               -               -               -
